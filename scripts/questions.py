@@ -6,7 +6,7 @@ results_folder = 'results'
 def save(table, filename, index=True):
     os.makedirs(results_folder, exist_ok=True)
     table.to_csv(f"{results_folder}/{filename}", index=index)
-# Question 1. What are the min, max and median of the numerical columns? 
+# Question 1. What are the min, max, mean and median of the numerical columns? 
 def min_max_median(df):
     answer = df.describe().loc[["min", "max", "mean", "50%"]]
     save(answer, "q1_answer.csv")
@@ -44,8 +44,8 @@ def tar_bone_width(df):
     save(answer, "q6_answer.csv")
     return answer
 #proceed to the scripts/plots.py to create the bar chart for research Q1
-# research qustion 2. 
-# Do wading bird have bigger ration of leg size to wing size?
+# research question 2. 
+# Do wading bird have bigger ratio of leg size to wing size?
 def leg_wing_ratio(df):
     """Own question 2: mean ratio of tibia length to humerus length per type."""
     with_ratio = df.assign(leg_wing_ratio=df["tibl"] / df["huml"])

@@ -14,12 +14,12 @@ min_max_median(df)
 top_and_bottom(df, column="feml", n=3)
 mean_per_type(df, category="type", value="ulnal")
 rows_for_condition(df, column="huml", threshold=100)
-corelation_value = correlation(df, column_a="huml", column_b="feml")
+correlation_value = correlation(df, column_a="huml", column_b="feml")
 mean_tar = tar_bone_width(df)
 mean_ratio = leg_wing_ratio(df)
 
 plot_correlation_scatter(df, x_column="huml", y_column="feml",
-    title=f"Humerus length vs femur length (correlation: {corelation_value})",
+    title=f"Humerus length vs femur length (correlation: {correlation_value})",
     x_label="Humerus length (mm)", y_label="Femur length (mm)",
     path="results/q5_scatterplot.png")
 
