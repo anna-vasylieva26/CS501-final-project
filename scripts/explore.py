@@ -9,5 +9,5 @@ def explore_data(df):
     print(df.head())             # what does it look like?
     print("How many missing values and where are they?")
     print(df.isna().sum())       # missing values per column
-    print("How many categories are in the data?")
-    print(df.columns.unique())
+    print("How many categories are in the data?")    
+    print(df.columns.unique())   # which categories are there?
