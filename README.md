@@ -10,12 +10,13 @@ For this project I use "Birds' Bones and Living Habits" dataset found on Keggle 
 
 This dataset has 420 rows and 12 columns. 
 
-The "id" column has int64 type (whole numbers), column "type" has str type (text) and other columns have the float64 type (decimals or missing values). Almost all columns have a missing values, but their amount is relatively small - from 1 to 3 missing values per column. 
+The "id" column has int64 type (whole numbers), column "type" has str type (text) and other columns have the float64 type (decimals or missing values). Almost all columns have a missing values, but their amount is relatively small - from 1 to 3 missing of values per column. 
+
 Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 'femw', 'tibl', 'tibw','tarl', 'tarw', 'type'. One row in this dataset represents one bird. Overall here we have data about length and diameter of the birds' bones, such as Humerus (hum), Ulna (ulna), Femur (fem), Tibiotarsus (tib) and Tarsometatarsus (tar). Abreviations in the column "type" mean SW: Swimming Birds; W: Wading Birds, T: Terrestrial Birds, R: Raptors, P: Scansorial Birds, SO: Singing Birds. 
 
 
 # Q1-Q5 answers + two extra questions
-*What are the min, max, mean and median of your numeric columns?*
+*Question 1. What are the min, max, mean and median of your numeric columns?*
 | Column | Min    | Max    | Median (50%) |
 |--------|--------|--------|--------------|
 | id     | 0.00   | 419.00 | 209.50       |
@@ -45,6 +46,13 @@ To answer this question I decided to obtain the mean ulna length ("ulnal" column
 | T    | 45.62                    |
 | W    | 78.10                    |
 
+*Question 4. How many rows meet a condition you choose? What % of all rows?*
+To answer this question I decided to chose the following condition: Humerus length > 100. 
+There are 93 rows that satisfy the condition. And the percentage is 22.14%
+
+*Question 5.  Are two numeric columns related?*
+To answer this question I decided to see if length of humerus and femur correlate. 
+The obtained correlation coefficient is 0.77. Given this valus and the scatter plot, we can the that Humerus length and Ferum length positively correlate. 
 
 # Conclusion
 
