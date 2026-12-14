@@ -5,3 +5,7 @@ with open("data/bird.csv") as f:
     df = pd.read_csv(f)
     q1 = df.describe().loc[["min", "max", "50%"]]
     q1.to_csv("results/q1_answer.csv", index=False)
+    # Question 2. Which are the top 3 and bottom 3 rows by a numeric column?
+    print(df.sort_values("feml", ascending=False).head(3)) #highest first
+    print(df.sort_values("feml", ascending=True).head(3)) #lowest first
+    

@@ -29,7 +29,9 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 | tarw   | 0.66   | 14.09  | 2.23         |
 
 *Question 2. Which are the top 3 and bottom 3 rows by a numeric column?*
+To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 
 
+*Question 3. 
 # Conclusion
 
 # Problems
