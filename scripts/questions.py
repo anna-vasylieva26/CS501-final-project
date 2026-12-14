@@ -8,4 +8,6 @@ with open("data/bird.csv") as f:
     # Question 2. Which are the top 3 and bottom 3 rows by a numeric column?
     print(df.sort_values("feml", ascending=False).head(3)) #highest first
     print(df.sort_values("feml", ascending=True).head(3)) #lowest first
-    
+    # Question 3. How many rows per category, and the mean of a numeric column per category?
+    q3 = df.groupby("type")["ulnal"].mean()
+    q3.to_csv("results/q3_answer.csv", index = True)

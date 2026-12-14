@@ -7,7 +7,9 @@ This repository contains materials related to the final project for the CS501 co
 
 # Data used in the project
 For this project I use "Birds' Bones and Living Habits" dataset found on Keggle (https://www.kaggle.com/datasets/zhangjuefei/birds-bones-and-living-habits). 
+
 This dataset has 420 rows and 12 columns. 
+
 The "id" column has int64 type (whole numbers), column "type" has str type (text) and other columns have the float64 type (decimals or missing values). Almost all columns have a missing values, but their amount is relatively small - from 1 to 3 missing values per column. 
 Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 'femw', 'tibl', 'tibw','tarl', 'tarw', 'type'. One row in this dataset represents one bird. Overall here we have data about length and diameter of the birds' bones, such as Humerus (hum), Ulna (ulna), Femur (fem), Tibiotarsus (tib) and Tarsometatarsus (tar). Abreviations in the column "type" mean SW: Swimming Birds; W: Wading Birds, T: Terrestrial Birds, R: Raptors, P: Scansorial Birds, SO: Singing Birds. 
 
@@ -31,7 +33,19 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 *Question 2. Which are the top 3 and bottom 3 rows by a numeric column?*
 To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 
 
-*Question 3. 
+*Question 3. How many rows per category, and the mean of a numeric column per category?*
+To answer this question I decided to obtain the mean ulna length ("ulnal" column) for each bird type. 
+
+| Type | Mean ulna length (ulnal) |
+|------|--------------------------|
+| P    | 39.18                    |
+| R    | 100.34                   |
+| SO   | 26.40                    |
+| SW   | 111.76                   |
+| T    | 45.62                    |
+| W    | 78.10                    |
+
+
 # Conclusion
 
 # Problems
