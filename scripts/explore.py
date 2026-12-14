@@ -1,6 +1,6 @@
 import pandas as pd
 
-def data_exploration(df):
+def explore_data(df):
     print("How many rows and columns?")
     print(df.shape)       # how many rows and columns?
     print("Which columns are numbers, which are text?")
