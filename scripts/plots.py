@@ -2,35 +2,43 @@ import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import os
+from questions import tar_bone_width, leg_wing_ratio
 
-df = pd.read_csv("data/bird.csv")
-correlation = round(df["huml"].corr(df["feml"]), 2)
-print(correlation)
-fig, ax = plt.subplots()
-ax.scatter(df["huml"], df["feml"])
-ax.set_title(f"Scatter plot of Humerus length vs Femur length (Correlation: {correlation})")
-ax.set_xlabel("Humerus length")
-ax.set_ylabel("Femur length")
-fig.savefig("results/q5_scatterplot.png")
-plt.show()
+path = "results"
+def prepare_folder(path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+
+#First plot. 
+
+def plot_correlation_scatter(df, x_column, y_column, title, x_label, y_label, path):
+    prepare_folder(path)
+    fig, ax = plt.subplots()
+    ax.scatter(df[x_column], df[y_column])
+    ax.set_title(title)
+    ax.set_xlabel(x_label)
+    ax.set_ylabel(y_label)
+    fig.savefig(path)
+    plt.close(fig)
+
 
 #Second plot. For the frist personal research question. 
-mean_tar = df.groupby("type")["tarw"].mean()
-fig, ax = plt.subplots()
-ax.bar(mean_tar.index, mean_tar.values)
-ax.set_title("Mean Tarsometatarsus width for different types of birds")
-ax.set_xlabel("Type of Bird")
-ax.set_ylabel("Mean (mm)")
-fig.savefig("results/q6_barchart.png")
-plt.show()
+def plot_mean_barchart(mean_tar):
+    fig, ax = plt.subplots()
+    ax.bar(mean_tar.index, mean_tar.values)
+    ax.set_title("Mean Tarsometatarsus width for different types of birds")
+    ax.set_xlabel("Type of Bird")
+    ax.set_ylabel("Mean (mm)")
+    fig.savefig("results/q6_barchart.png")
+    plt.close(fig)
 
 #Third plot. For the second personal research question.
-df["leg_wing_ratio"] = df["tibl"] / df["huml"]
-mean_ratio = df.groupby ("type")["leg_wing_ratio"].mean()
-fig, ax = plt.subplots()
-ax.bar(mean_ratio.index, mean_ratio.values)
-ax.set_title("Mean Leg-to-Wing length ratio for different types of birds")
-ax.set_xlabel("Type of Bird")
-ax.set_ylabel("Mean (mm)")
-fig.savefig("results/q7_barchart.png")
-plt.show()
+def plot_bone_ratio_barchart(mean_ratio):
+    fig, ax = plt.subplots()
+    ax.bar(mean_ratio.index, mean_ratio.values)
+    ax.set_title("Mean tibia-to-humerus length ratio for different types of birds")
+    ax.set_xlabel("Type of bird")
+    ax.set_ylabel("Mean ratio (tibia length / humerus length)")
+    fig.savefig("results/q7_barchart.png")
+    plt.close(fig)
+

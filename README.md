@@ -35,6 +35,7 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 
 
 *Question 3. How many rows per category, and the mean of a numeric column per category?*
+Since the table has 420 rows in total, each category has 420 rows. 
 To answer this question I decided to obtain the mean ulna length ("ulnal" column) for each bird type. 
 
 | Type | Mean ulna length (ulnal) |
