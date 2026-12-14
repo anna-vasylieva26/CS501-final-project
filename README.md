@@ -54,6 +54,9 @@ There are 93 rows that satisfy the condition. And the percentage is 22.14%
 To answer this question I decided to see if length of humerus and femur correlate. 
 The obtained correlation coefficient is 0.77. Given this valus and the scatter plot, we can the that Humerus length and Ferum length positively correlate. 
 
+*My research question 1. What are the mean length and width of bones that belong to the Singing Birds type?*
+To answer this question I want to produce a table, that groupes SO type and has the mean for each column (bone type). Additionally I want to create a histogram plot to ilustrate my results. 
+
 # Conclusion
 
 # Problems
