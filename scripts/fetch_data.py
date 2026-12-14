@@ -2,9 +2,16 @@ import requests
 import os
 import zipfile 
 
+
 url = "https://www.kaggle.com/api/v1/datasets/download/zhangjuefei/birds-bones-and-living-habits"
-auth = (os.environ["KAGGLE_USERNAME"], os.environ["KAGGLE_KEY"])
+username = os.environ.get("KAGGLE_USERNAME")
+key = os.environ.get("KAGGLE_KEY")
+
+if not username or not key:
+    raise SystemExit("You have to set KAGGLE_USERNAME and KAGGLE_KEY environment variables first.")
+auth = (username, key)
 os.makedirs("data", exist_ok=True)
+
 response = requests.get(url, auth=auth)
 response.raise_for_status()
 
