@@ -4,7 +4,24 @@ This repository contains materials related to the final project for the CS501 co
 
 
 # How to run project? 
+1. Clone the repository and go into the project folder.
+2. Create a virtual environment:
+*python3 -m venv .venv*
+*source .venv/bin/activate*        # Windows: .venv\Scripts\activate
+3. Install all the needed tools with the correct version:
+*pip install -r requirements.txt*
+4. Run the analysis from the project root:
+*python3 scripts/main.py*
+The graphs and tables would be saved into the folder results/
 
+The dataset is actually already saved in the data/ for this project, but if you need to fetch the data from Keggle by yourself, make sure you do the following steps: 
+1) Create account on the https://www.kaggle.com/.
+2) Generate your own API tockens. 
+3) Through the terminal set them the key and username as a variables: 
+$env:KAGGLE_USERNAME = "your_kaggle_username"
+$env:KAGGLE_KEY = "your_kaggle_key"
+4) You can now run fetch_data.py through the terminal:
+*python3 scripts/fetch_data.py*
 # Data used in the project
 For this project I use "Birds' Bones and Living Habits" dataset found on Keggle (https://www.kaggle.com/datasets/zhangjuefei/birds-bones-and-living-habits). 
 
@@ -35,7 +52,7 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 
 
 *Question 3. How many rows per category, and the mean of a numeric column per category?*
-Since the table has 420 rows in total, each category has 420 rows. 
+For category I chose bird type. Results are the following: P - 38 rows, R - 49, SO -126, SW - 116, T - 23, W - 65.
 To answer this question I decided to obtain the mean ulna length ("ulnal" column) for each bird type. 
 
 | Type | Mean ulna length (ulnal) |
@@ -67,4 +84,20 @@ Answer: my idea was wrong and actually the Swimming Birds have the biggest leg-t
 
 # Conclusion
 
+My scripts allow the user to obtain:
+- general information about the dataset (rows/columns; type of data, amont of missing values per each column, see how many categories (columns) there are);
+- obtain the csv with min, max and median values for all columns; 
+- obtain the csv files with 3 top and 3 bottom rows for chosen column (user can set column and amount of top and bottom rows that they want to see);
+- obtain the csv file with the number of rows that each category has, and the calculated mean value (it is possible to chose different category instead of "type");
+- obtain csv file with the number of rows that satisfy a certain condition for one column and also with the percentage value from all rows in the table (user can chose a column and condition(threshold)); 
+- correlation value that is calculated for "huml" and "feml" columns (can be changed to other columns);
+- scatter plot for question 5;
+- bar chart and csv file that illustrate the width of Tarsometatarsus bone across different types of birds;
+- bar chart and csv file that illustrate the mean tibula-to-humerus length ration across different types of birds.
+
+Additionally my project has requirement.txt file, so the user can know which versions of packages vere used. Also here users can find an instruction on how to fetch the data from Keggle by themselves, using my fetch_data.py script.
 # Problems
+1. Initially it was hard to understand how I need to access data directly from Keggle without downloading it manually. However, through the trial-and-error method I understood that I need to create the personal account on this platfom and generate API tocken, that I used to fetch the data. 
+2. Also had a confution about the usage of os and zipfile packages. Was not sure if I needed to add them to the requirements list, but I figured out that they are integrated python packages, so it is not needed. 
+3. In the fetch_data.py, also didn't now what to do with the data, after I downloaded it, because it was a zip, rather then csv file. Solved the problem by more googling on how to unzip the file using Python.
+4. Had some minor problems during the creation of functions, but I solved them by reading errors and pasting them in the search to see exactly what was the problem.

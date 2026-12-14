@@ -12,7 +12,7 @@ if not username or not key:
 auth = (username, key)
 os.makedirs("data", exist_ok=True)
 
-response = requests.get(url, auth=auth)
+response = requests.get(url, auth=(username, key))
 response.raise_for_status()
 
 with open("data/birds.zip", "wb") as f:
