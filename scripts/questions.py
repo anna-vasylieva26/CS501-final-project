@@ -26,5 +26,7 @@ print(correlation)
 # proceed to the scripts/plots.py to create the scatter plot for q5.
 # My research question 1: 
 # What are the mean length and width of bones that belong to the Singing Birds type?
-singing_birds = df[df["type"] == "SO"]
-print(singing_birds.mean(numeric_only=True))
+mean_tar = df.groupby("type")["tarw"].mean()
+mean_tar.to_csv("results/q6_answer.csv", index = True)
+print(mean_tar)
+#proceed to the scripts/plots.py to create the bar chart for research Q1
