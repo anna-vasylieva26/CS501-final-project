@@ -34,18 +34,18 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 
 # Q1-Q5 answers + two extra questions
 *Question 1. What are the min, max, mean and median of your numeric columns?*
-| Column | Meaning | Min | Max | Median |
-|--------|---------|----:|----:|-------:|
-| huml | Humerus length | 9.85 | 420.00 | 44.18 |
-| humw | Humerus width | 1.14 | 17.84 | 3.50 |
-| ulnal | Ulna length | 14.09 | 422.00 | 43.71 |
-| ulnaw | Ulna width | 1.00 | 12.00 | 2.95 |
-| feml | Femur length | 11.83 | 117.07 | 31.13 |
-| femw | Femur width | 0.93 | 11.64 | 2.52 |
-| tibl | Tibiotarsus length | 5.50 | 240.00 | 52.12 |
-| tibw | Tibiotarsus width | 0.87 | 11.03 | 2.49 |
-| tarl | Tarsometatarsus length | 7.77 | 175.00 | 31.74 |
-| tarw | Tarsometatarsus width | 0.66 | 14.09 | 2.23 |
+| Column | Meaning | Min | Max | Mean | Median |
+|--------|---------|----:|----:|-----:|-------:|
+| huml | Humerus length | 9.85 | 420.00 | 64.65 | 44.18 |
+| humw | Humerus width | 1.14 | 17.84 | 4.37 | 3.50 |
+| ulnal | Ulna length | 14.09 | 422.00 | 69.12 | 43.71 |
+| ulnaw | Ulna width | 1.00 | 12.00 | 3.60 | 2.95 |
+| feml | Femur length | 11.83 | 117.07 | 36.87 | 31.13 |
+| femw | Femur width | 0.93 | 11.64 | 3.22 | 2.52 |
+| tibl | Tibiotarsus length | 5.50 | 240.00 | 64.66 | 52.12 |
+| tibw | Tibiotarsus width | 0.87 | 11.03 | 3.18 | 2.49 |
+| tarl | Tarsometatarsus length | 7.77 | 175.00 | 39.23 | 31.74 |
+| tarw | Tarsometatarsus width | 0.66 | 14.09 | 2.93 | 2.23 |
 
 *Question 2. Which are the top 3 and bottom 3 rows by a numeric column?*
 To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 

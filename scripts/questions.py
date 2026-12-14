@@ -8,7 +8,7 @@ def save(table, filename, index=True):
     table.to_csv(f"{results_folder}/{filename}", index=index)
 # Question 1. What are the min, max and median of the numerical columns? 
 def min_max_median(df):
-    answer = df.describe().loc[["min", "max", "50%"]]
+    answer = df.describe().loc[["min", "max", "mean", "50%"]]
     save(answer, "q1_answer.csv")
     return answer
 # Question 2. Which are the top 3 and bottom 3 rows by a numeric column?
