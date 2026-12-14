@@ -25,8 +25,21 @@ correlation = round(df["huml"].corr(df["feml"]), 2)
 print(correlation)
 # proceed to the scripts/plots.py to create the scatter plot for q5.
 # My research question 1: 
-# What are the mean length and width of bones that belong to the Singing Birds type?
+# What are the mean width of the Tarsometatarsus bone for each bird type?
 mean_tar = df.groupby("type")["tarw"].mean()
 mean_tar.to_csv("results/q6_answer.csv", index = True)
 print(mean_tar)
 #proceed to the scripts/plots.py to create the bar chart for research Q1
+# research qustion 2. 
+# Do wading bird have bigger ration of leg size to wing size?
+df["leg_wing_ratio"] = df["tibl"] / df["huml"]
+
+q7 = (
+    df.groupby("type")["leg_wing_ratio"]
+    .mean()
+    .sort_values(ascending=False)
+    .rename("mean_ratio")
+)
+print(q7)
+q7.to_csv("results/q7_answer.csv")
+#To see the plot proceed to the plots.py 

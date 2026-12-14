@@ -23,3 +23,14 @@ ax.set_xlabel("Type of Bird")
 ax.set_ylabel("Mean (mm)")
 fig.savefig("results/q6_barchart.png")
 plt.show()
+
+#Third plot. For the second personal research question.
+df["leg_wing_ratio"] = df["tibl"] / df["huml"]
+mean_ratio = df.groupby ("type")["leg_wing_ratio"].mean()
+fig, ax = plt.subplots()
+ax.bar(mean_ratio.index, mean_ratio.values)
+ax.set_title("Mean Leg-to-Wing length ratio for different types of birds")
+ax.set_xlabel("Type of Bird")
+ax.set_ylabel("Mean (mm)")
+fig.savefig("results/q7_barchart.png")
+plt.show()

@@ -57,7 +57,12 @@ The obtained correlation coefficient is 0.77. Given this valus and the scatter p
 *My research question 1. What are the mean width of the Tarsometatarsus bone for each bird type?*
 To answer this question I want to produce a table, that has the data of mean Tarsometatarsus width for each bird type. Additionally I want to create a barchart  to ilustrate my results. 
 
+Answer: Swimming birds and Raptors have the widest Tarsometatarsus bone, Terrestrial Birds and Wading bird have the middle value and finally the Scansorial Birds and Singing birds have the smallest width of the Tarsometatarsus bone. 
 
+*My research question 2. Do wading bird have bigger ration of leg size to wing size?*
+To answer this question, I will create an additional column "l_w_ratio" where I would place the ratio - Tibiotarsus length / Humerus length. For the next step I would produce the bar chart, where I would compare mean of the "l_w_ratio" column for each bird type. I saved both the table that has mean value of "l_w_ratio" column and the barchart. 
+
+Answer: my idea was wrong and actually the Swimming Birds have the biggest leg-to-wing ratio. 
 
 # Conclusion
 
