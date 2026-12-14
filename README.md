@@ -34,19 +34,18 @@ Dataset has 12 unique columns - 'id', 'huml', 'humw', 'ulnal', 'ulnaw', 'feml', 
 
 # Q1-Q5 answers + two extra questions
 *Question 1. What are the min, max, mean and median of your numeric columns?*
-| Column | Min    | Max    | Median (50%) |
-|--------|--------|--------|--------------|
-| id     | 0.00   | 419.00 | 209.50       |
-| huml   | 9.85   | 420.00 | 44.18        |
-| humw   | 1.14   | 17.84  | 3.50         |
-| ulnal  | 14.09  | 422.00 | 43.71        |
-| ulnaw  | 1.00   | 12.00  | 2.95         |
-| feml   | 11.83  | 117.07 | 31.13        |
-| femw   | 0.93   | 11.64  | 2.52         |
-| tibl   | 5.50   | 240.00 | 52.12        |
-| tibw   | 0.87   | 11.03  | 2.49         |
-| tarl   | 7.77   | 175.00 | 31.74        |
-| tarw   | 0.66   | 14.09  | 2.23         |
+| Column | Meaning | Min | Max | Median |
+|--------|---------|----:|----:|-------:|
+| huml | Humerus length | 9.85 | 420.00 | 44.18 |
+| humw | Humerus width | 1.14 | 17.84 | 3.50 |
+| ulnal | Ulna length | 14.09 | 422.00 | 43.71 |
+| ulnaw | Ulna width | 1.00 | 12.00 | 2.95 |
+| feml | Femur length | 11.83 | 117.07 | 31.13 |
+| femw | Femur width | 0.93 | 11.64 | 2.52 |
+| tibl | Tibiotarsus length | 5.50 | 240.00 | 52.12 |
+| tibw | Tibiotarsus width | 0.87 | 11.03 | 2.49 |
+| tarl | Tarsometatarsus length | 7.77 | 175.00 | 31.74 |
+| tarw | Tarsometatarsus width | 0.66 | 14.09 | 2.23 |
 
 *Question 2. Which are the top 3 and bottom 3 rows by a numeric column?*
 To answer this question I chose the "feml" column (femur length). The top 3 longest femur bones have the following length - 117.07, 110.54, 108.85. The top 3 smallest femur bones length is - 11.83, 12.21, 12.32. 
@@ -55,14 +54,14 @@ To answer this question I chose the "feml" column (femur length). The top 3 long
 For category I chose bird type. Results are the following: P - 38 rows, R - 49, SO -126, SW - 116, T - 23, W - 65.
 To answer this question I decided to obtain the mean ulna length ("ulnal" column) for each bird type. 
 
-| Type | Mean ulna length (ulnal) |
-|------|--------------------------|
-| P    | 39.18                    |
-| R    | 100.34                   |
-| SO   | 26.40                    |
-| SW   | 111.76                   |
-| T    | 45.62                    |
-| W    | 78.10                    |
+| Type | Count | Mean ulna length (mm) |
+|------|------:|----------------------:|
+| P | 38 | 39.18 |
+| R | 49 | 100.34 |
+| SO | 126 | 26.40 |
+| SW | 116 | 111.76 |
+| T | 23 | 45.62 |
+| W | 65 | 78.10 |
 
 *Question 4. How many rows meet a condition you choose? What % of all rows?*
 To answer this question I decided to chose the following condition: Humerus length > 100. 
